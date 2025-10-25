@@ -13,4 +13,6 @@ form.addEventListener("submit", (e) => {
   } else {
     mensagem.textContent = "Usuário ou senha incorretos.";
   }
+
+  window.location.href = "dashboard.html";
 });
